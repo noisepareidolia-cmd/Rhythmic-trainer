@@ -1,0 +1,6 @@
+{
+  "name": "PulseGrid",
+  "description": "Continuously generates 4-bar random rhythmic patterns with mixed time signatures and single-bar looping for playing along.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
